@@ -1,0 +1,74 @@
+:root {
+    --bg-color: #f4f7f6;
+    --card-bg: #ffffff;
+    --primary-text: #2d3436;
+    --accent: #6c5ce7;
+    --income: #00b894;
+    --expense: #d63031;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    color: var(--primary-text);
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.balance-card {
+    background: var(--accent);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 20px 0;
+    box-shadow: 0 10px 20px rgba(108, 92, 231, 0.2);
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline-color: var(--accent);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+button:active { transform: scale(0.98); }
+
+.history h3 { border-bottom: 1px solid #ddd; padding-bottom: 10px; margin-top: 30px; }
+
+.list { list-style: none; padding: 0; }
+
+.list li {
+    background: var(--card-bg);
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: relative;
+    border-right: 5px solid #bbb;
+}
+
+.list li.plus { border-right-color: var(--income); }
+.list li.minus { border-right-color: var(--expense); }
