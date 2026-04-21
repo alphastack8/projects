@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Form with Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="form-wrapper">
+            <h1>User Information Form</h1>
+            <form id="userForm" class="form">
+                <div class="form-group">
+                    <label for="image">Upload Image</label>
+                    <input type="file" id="image" accept="image/*" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName" placeholder="Enter your first name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName" placeholder="Enter your last name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" placeholder="Enter your age" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+
+        <div id="cardContainer" class="card-container hidden">
+            <div class="user-card">
+                <div class="card-image-wrapper">
+                    <img id="userImage" src="" alt="User Image" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h2 id="cardName" class="card-title"></h2>
+                    <div class="card-details">
+                       
+                        <p class="detail-item">
+                            <span class="label">Age:</span>
+                            <span id="cardAge" class="value"></span>
+                        </p>
+                        <p class="detail-item">
+                            <span class="label">Email:</span>
+                            <span id="cardEmail" class="value"></span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
